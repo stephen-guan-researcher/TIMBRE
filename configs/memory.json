@@ -1,0 +1,10 @@
+{
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "prefix_fraction": 0.2,
+  "seed": 20260924,
+  "steps": 256,
+  "top_k": 16,
+  "weight_decay": 0.0,
+  "width": 64
+}

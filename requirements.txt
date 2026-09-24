@@ -1,0 +1,13 @@
+# Tested on CPython 3.11; CPU inference and training.
+torch==2.12.1
+numpy==2.4.4
+chronos-forecasting==2.3.1
+transformers==4.57.6
+huggingface-hub==0.36.2
+safetensors==0.8.0
+tokenizers==0.22.2
+pandas==3.0.2
+scipy==1.17.1
+accelerate==1.14.0
+einops==0.8.2
+certifi

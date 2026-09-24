@@ -1,0 +1,23 @@
+{
+  "repo_id": "XinyuGuan/TIMBRE",
+  "release": "2026-09-24-development",
+  "base_model": "amazon/chronos-2",
+  "base_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "base_config_name_or_path": "amazon/chronos-2",
+  "adapters": {
+    "full": {
+      "path": "full/adapter.pt",
+      "sha256": "d51b48bb685a8c682c1164bf93cf03b99b5a24ecc2a716c52ae84e8000204f38",
+      "tensor_count": 44,
+      "num_parameters": 462278
+    },
+    "ordinary_esm": {
+      "path": "ordinary_esm/adapter.pt",
+      "sha256": "7434327c809c5ecc4c9565be2b5ef1374126b40196cb51ad5a1d4d9ae678a91c",
+      "tensor_count": 44,
+      "num_parameters": 462278
+    }
+  },
+  "memory_snapshots": "memory/SNAPSHOTS.json",
+  "memory_count": 17
+}

@@ -1,0 +1,23 @@
+{
+  "run_config": {
+    "batch_size": 32,
+    "device": "cpu",
+    "epochs": 1,
+    "heads": 4,
+    "lr": 0.0001,
+    "seed": 17,
+    "token_budget": 256,
+    "u_dim": 16,
+    "weight_decay": 0.01,
+    "width": 64
+  },
+  "model_config": {
+    "arm": "FULL",
+    "heads": 4,
+    "score_dim": 2,
+    "text_dim": 1024,
+    "u_dim": 16,
+    "width": 64
+  },
+  "checkpoint_selection": "last_only_no_tune_selection"
+}
