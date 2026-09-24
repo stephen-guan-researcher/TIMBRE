@@ -2,7 +2,7 @@
 torch==2.12.1
 numpy==2.4.4
 chronos-forecasting==2.3.1
-transformers==4.57.6
+transformers==5.10.1
 huggingface-hub==0.36.2
 safetensors==0.8.0
 tokenizers==0.22.2
