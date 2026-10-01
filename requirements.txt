@@ -1,5 +1,5 @@
 # Tested on CPython 3.11; CPU inference and training.
-torch==2.12.1
+torch==2.13.0
 numpy==2.4.4
 chronos-forecasting==2.3.1
 transformers==4.57.6
